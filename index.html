@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APUSH Unit 5 (1844–1877) — MCQ &amp; DBQ Study Hub</title>
+  <meta name="description" content="Interactive AP U.S. History Unit 5 (Period 5: 1844–1877) practice hub combining stimulus-based MCQs with instant explanations, 8 distinct DBQ varieties, and live web scouring of Library of Congress, Wikisource, and Wikipedia.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Sticky Navigation Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">V</span>
+        <span>APUSH Unit 5</span>
+        <span class="brand-dates">1844–1877</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary sections">
+        <a href="mcq-practice.html" class="nav-link">Section Practice</a>
+        <a href="#mcq-section" class="nav-link">MCQs</a>
+        <a href="#dbq-section" class="nav-link">DBQs</a>
+        <a href="#scour-section" class="nav-link">Web Scourer</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="score-pill" id="score-pill" aria-live="polite">
+          <span>Score: <strong>0/0</strong></span>
+          <span class="score-pct">(0%)</span>
+        </div>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode">☾</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero" id="top">
+    <div class="container">
+      <span class="hero-eyebrow">AP U.S. History · Period 5 (1844–1877)</span>
+      <h1>Manifest Destiny, Civil War &amp; Reconstruction Practice Hub</h1>
+      <p class="hero-lead">
+        Web-curated, stimulus-based multiple-choice questions with instant grading and automatic explanations when you miss a question—followed by 8 distinct varieties of full Document-Based Questions and a live primary-source web scourer.
+      </p>
+      <div class="hero-stats">
+        <span class="stat-badge"><span class="dot"></span><span id="hero-mcq-count">31 Stimulus MCQs · Charts &amp; Primary Sources</span></span>
+        <span class="stat-badge"><span class="dot dot-amber"></span><span id="hero-dbq-count">8 DBQ Varieties · 58 Documents</span></span>
+        <span class="stat-badge"><span class="dot dot-green"></span><span>Live Web Scouring</span></span>
+      </div>
+      <div class="hero-ctas">
+        <a href="mcq-practice.html" class="btn btn-primary">Start MCQ Practice</a>
+        <a href="#dbq-section" class="btn btn-secondary">Jump to DBQs (8 Varieties)</a>
+        <a href="#scour-section" class="btn btn-ghost">Scour Live Sources</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 1: Multiple-Choice Questions (MCQs) -->
+  <section class="main-section" id="mcq-section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Section 1 · Immediate Feedback</span>
+          <h2 class="section-title">Stimulus-Based Multiple-Choice Questions</h2>
+          <p class="section-desc">
+            Click any choice (A–D) to grade immediately. Wrong answers automatically open a detailed explanation showing why your choice was wrong and why the correct answer is right.
+          </p>
+        </div>
+        <a href="mcq-practice.html" class="btn btn-primary btn-sm">Section-by-Section Mode →</a>
+      </div>
+
+      <div class="toolbar">
+        <div class="chip-row" id="mcq-filter-chips" role="group" aria-label="Filter MCQs by topic"></div>
+
+        <div class="toolbar-controls">
+          <div class="progress-wrap">
+            <div class="progress-track" aria-hidden="true">
+              <div class="progress-fill" id="mcq-progress-fill"></div>
+            </div>
+            <span class="progress-label" id="mcq-progress-label">0 / 31 answered · 0% accuracy</span>
+          </div>
+
+          <div class="control-group">
+            <label class="toggle-label">
+              <input type="checkbox" id="always-show-exp">
+              <span>Always show explanation on correct answers</span>
+            </label>
+            <button type="button" class="btn btn-secondary btn-sm" id="shuffle-mcqs-btn">Shuffle Sets</button>
+            <button type="button" class="btn btn-danger-ghost" id="reset-quiz-btn">Reset Quiz</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="mcq-sets-container" id="mcq-sets-container"></div>
+
+      <div class="mastery-card" id="mastery-card" hidden>
+        <h3>Unit 5 Topic Mastery</h3>
+        <div class="mastery-grid" id="mastery-grid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: Document-Based Questions (DBQs) — directly after MCQs -->
+  <section class="main-section" id="dbq-section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Section 2 · Multiple Varieties</span>
+          <h2 class="section-title">Document-Based Questions (DBQs)</h2>
+          <p class="section-desc">
+            Eight full APUSH Period 5 DBQs spanning Causation, Continuity &amp; Change (CCOT), Comparison, Turning Point, Migration &amp; Identity, Constitutional Crisis, Home Front Mobilization, and the End of Reconstruction—each with 7–8 primary-source documents, HIPP hints, outside evidence banks, a 60-minute timer, and a 7-point rubric checklist.
+          </p>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="chip-row" id="dbq-filter-chips" role="group" aria-label="Filter DBQs by variety"></div>
+      </div>
+
+      <div class="dbq-list" id="dbq-list"></div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: Live Web Scourer & Source Aggregator -->
+  <section class="main-section" id="scour-section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Section 3 · Live Archives &amp; Extensions</span>
+          <h2 class="section-title">Live Internet Scourer &amp; Source Directory</h2>
+          <p class="section-desc">
+            Actively search the Library of Congress, Wikisource, and Wikipedia directly from your browser for additional APUSH Unit 5 (1844–1877) primary sources, speeches, maps, and historical context.
+          </p>
+        </div>
+      </div>
+
+      <div class="scour-panel">
+        <form class="scour-form" id="scour-form">
+          <label for="scour-input" class="sr-only">Search Unit 5 primary sources</label>
+          <input
+            type="search"
+            id="scour-input"
+            class="scour-input"
+            placeholder="Search Unit 5 sources (e.g., Dred Scott, Fugitive Slave Act, Emancipation Proclamation)..."
+            required
+          >
+          <button type="submit" class="btn btn-primary">Scour Live Web</button>
+        </form>
+
+        <div class="chip-row" id="scour-presets" aria-label="Quick Unit 5 search topics"></div>
+        <div class="scour-status" id="scour-status" aria-live="polite">
+          Click a topic chip above or enter a keyword to fetch live results from Library of Congress, Wikisource, and Wikipedia.
+        </div>
+        <div class="scour-status" id="supplement-status"></div>
+        <div class="scour-results" id="scour-results"></div>
+      </div>
+
+      <div class="two-col-grid">
+        <div class="scour-panel">
+          <h3 style="margin-top:0; font-family:var(--font-serif); color:var(--ink);">Import Custom Question Pack (JSON)</h3>
+          <p style="font-size:0.86rem; color:var(--muted); margin-top:0;">
+            Paste JSON containing <code>mcqs</code>, <code>mcqSets</code>, or <code>dbqs</code> arrays (such as output from <code>scripts/scour_unit5.py</code>) to add extra questions straight into this page.
+          </p>
+          <textarea
+            id="import-json-input"
+            class="import-textarea"
+            placeholder='{ "mcqs": [ ... ], "dbqs": [ ... ] }'
+          ></textarea>
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:0.6rem; flex-wrap:wrap;">
+            <button type="button" class="btn btn-secondary btn-sm" id="import-json-btn">Import Pack</button>
+            <span id="import-status" style="font-size:0.83rem; color:var(--muted);"></span>
+          </div>
+        </div>
+
+        <div class="scour-panel">
+          <h3 style="margin-top:0; font-family:var(--font-serif); color:var(--ink);">Curated APUSH Unit 5 Web Directory</h3>
+          <ul class="directory-list" id="directory-list"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p style="margin:0 0 0.25rem;">
+        <strong>APUSH Unit 5 (1844–1877) MCQ &amp; DBQ Study Hub</strong> · Progress, drafts, and rubric scores save automatically in your browser.
+      </p>
+      <p style="margin:0;">
+        Primary-source texts sourced from public-domain archives (Library of Congress, Wikisource, National Archives, and classic APUSH prompts).
+      </p>
+    </div>
+  </footer>
+
+  <!-- Plain scripts (no ES modules) so the site works via both file:// and http:// -->
+  <script src="js/charts.js"></script>
+  <script src="js/data-mcqs.js"></script>
+  <script src="js/data-dbqs.js"></script>
+  <script src="js/scour.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

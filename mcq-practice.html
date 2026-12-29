@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APUSH Unit 5 — Section-by-Section MCQ Practice</title>
+  <meta name="description" content="Work section by section through APUSH Unit 5 (1844–1877) stimulus-based MCQs featuring visual charts, primary-source context (author, publication, year), and instant feedback.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Sticky Navigation Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">V</span>
+        <span>APUSH Unit 5</span>
+        <span class="brand-dates">Section Practice</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary sections">
+        <a href="index.html" class="nav-link">← Back to Hub</a>
+        <a href="index.html#dbq-section" class="nav-link">Jump to DBQs</a>
+        <a href="index.html#scour-section" class="nav-link">Web Scourer</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="score-pill" id="practice-score-pill" aria-live="polite">
+          <span>Score: <strong>0/0</strong></span>
+          <span class="score-pct">(0%)</span>
+        </div>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode">☾</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="practice-main">
+    <div class="container">
+      <!-- Top Progress & Section Stepper -->
+      <div class="practice-topbar">
+        <div class="practice-topbar-head">
+          <div>
+            <span class="section-kicker">APUSH Unit 5 (1844–1877) · Guided Practice</span>
+            <h1>Section-by-Section MCQ Practice</h1>
+          </div>
+          <div class="control-group">
+            <a href="index.html" class="btn btn-secondary btn-sm">← Back to Main Hub</a>
+            <button type="button" class="btn btn-danger-ghost" id="practice-reset-btn">Reset Progress</button>
+          </div>
+        </div>
+
+        <div class="toolbar-controls" style="margin-top:0; padding-top:0.75rem;">
+          <div class="progress-wrap">
+            <div class="progress-track" aria-hidden="true">
+              <div class="progress-fill" id="practice-progress-fill"></div>
+            </div>
+            <span class="progress-label" id="practice-progress-label">0 / 31 answered · 0% accuracy</span>
+          </div>
+
+          <div class="control-group">
+            <label class="toggle-label">
+              <input type="checkbox" id="practice-always-exp">
+              <span>Always show explanation on correct answers</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="stepper-nav" id="stepper-nav" role="navigation" aria-label="MCQ sections"></div>
+      </div>
+
+      <!-- Active Section Stage -->
+      <div class="practice-stage" id="practice-stage"></div>
+
+      <!-- Bottom Previous / Next Navigation -->
+      <div class="practice-footer-nav" id="practice-footer-nav">
+        <button type="button" class="btn btn-secondary" id="prev-section-btn">← Previous Section</button>
+        <span class="practice-step-indicator" id="step-indicator">Section 1 of 12</span>
+        <button type="button" class="btn btn-primary" id="next-section-btn">Next Section →</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p style="margin:0;">
+        <strong>APUSH Unit 5 Section-by-Section MCQ Practice</strong> · All answers stay synced automatically with <a href="index.html">the main study hub</a>.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Plain scripts (no ES modules) so the page works via both file:// and http:// -->
+  <script src="js/charts.js"></script>
+  <script src="js/data-mcqs.js"></script>
+  <script src="js/scour.js"></script>
+  <script src="js/mcq-practice.js"></script>
+</body>
+</html>
